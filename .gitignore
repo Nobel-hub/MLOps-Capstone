@@ -54,7 +54,7 @@ cover/
 # Translations
 *.mo
 *.pot
-
+local_s3/
 # Django stuff:
 *.log
 local_settings.py
